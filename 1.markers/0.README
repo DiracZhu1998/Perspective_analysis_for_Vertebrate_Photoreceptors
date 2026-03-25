@@ -1,0 +1,19 @@
+For atlas, please refer to the link: 
+https://doi.org/10.6084/m9.figshare.31850833
+
+nohup Rscript FindMarkers.R -I ../../0.atlas/Human.4Feb26.rds  -L annotated -O Hsap &
+nohup Rscript FindMarkers.R -I ../../0.atlas/Mouse.4Feb26.rds -L annotated -O Mmus &
+nohup Rscript FindMarkers.R -I ../../0.atlas/Squirrel.4Feb26.rds -L annotated -O Itri &
+nohup Rscript FindMarkers.R -I ../../0.atlas/Opossum.4Feb26.rds -L annotated -O Mdom &
+nohup Rscript FindMarkers.R -I ../../0.atlas/Lizard.4Feb26.rds -L annotated -O Asag &
+nohup Rscript FindMarkers.R -I ../../0.atlas/Chicken.4Feb26.rds -L annotated -O Ggal &
+nohup Rscript FindMarkers.R -I ../../0.atlas/Zebrafish.4Feb26.rds  -L annotated -O Drer &
+
+
+Rscript get_TF_markers.R -I Hsap.wilcox.FDR001.txt  -T ../TFs/Human_name.predicted_TFs.txt -O Hsap.wilcox.FDR001
+Rscript get_TF_markers.R -I Itri.wilcox.FDR001.txt  -T ../TFs/Itri.26.predicted_TFs.txt -O Itri.wilcox.FDR001
+Rscript get_TF_markers.R -I Mdom.wilcox.FDR001.txt  -T ../TFs/Opossum.26.predicted_TFs.txt  -O Mdom.wilcox.FDR001
+Rscript get_TF_markers.R -I Asag.wilcox.FDR001.txt  -T ../TFs/Lizard.26.predicted_TFs.txt  -O Asag.wilcox.FDR001
+Rscript get_TF_markers.R -I Ggal.wilcox.FDR001.txt  -T ../TFs/Chicken.26.predicted_TFs.txt  -O Ggal.wilcox.FDR001
+Rscript get_TF_markers.R -I Mmus.wilcox.FDR001.txt -T ../TFs/Mmus_EnsemblID.predicted_TFs.txt -O Mmus.wilcox.FDR001
+Rscript get_TF_markers.R -I Drer.wilcox.FDR001.txt -T ../TFs/Zebrafish.26.predicted_TFs.txt -O Drer.wilcox.FDR001

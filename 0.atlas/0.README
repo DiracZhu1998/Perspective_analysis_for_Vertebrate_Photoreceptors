@@ -1,0 +1,5 @@
+Please refer to Dario Tommasini and Karthik Shekhar recent publication for the details of datasets. I made few changes to cell names and clustering on the basis of their preprocess datasets, please use my github script to convert h5ad format to rds format.
+
+Dario Tommasini, Takeshi Yoshimatsu, Teresa Puthussery, Tom Baden, Karthik Shekhar, Comparative transcriptomic insights into the evolution of vertebrate photoreceptor types, Current Biology, Volume 35, Issue 10, 2025, Pages 2228-2239.e4, ISSN 0960-9822, https://doi.org/10.1016/j.cub.2025.03.060.
+
+Please refer to standardise atlas and modify annotation for my modification on the preprocessed datasets.
